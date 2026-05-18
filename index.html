@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bolo de Rolo Premium</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+
+    <nav class="navbar container">
+
+        <div class="logo">
+            Bolo de Rolo
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="produtos.html">Produtos</a></li>
+
+            <li><a href="combos.html">Combos</a></li>
+
+            <li><a href="sobre.html">Sobre</a></li>
+
+            <li><a href="contato.html">Contato</a></li>
+
+        </ul>
+
+        <div class="cart-button" onclick="openCart()">
+
+            🛒
+
+            <span id="cart-count">0</span>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content container">
+
+        <div class="hero-text">
+            <h1>Bolos de Rolo Artesanais Premium</h1>
+
+            <p>
+                Produção artesanal com sabor tradicional,
+                ingredientes selecionados e apresentação sofisticada.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="produtos.html" class="btn-primary">
+                    Ver Produtos
+                </a>
+
+                <a href="https://wa.me/5581993981009" class="btn-secondary">
+                    Pedir no WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="assets/images/banner/banner.jpg" alt="Bolo de Rolo">
+        </div>
+
+    </div>
+
+</section>
+
+<section class="highlights container">
+
+    <div class="section-title">
+        <h2>Destaques da Semana</h2>
+    </div>
+
+    <div class="products-grid" id="featured-products"></div>
+
+</section>
+
+<section class="combo-highlight">
+
+    <div class="container combo-box">
+
+        <div>
+            <h2>Combos Especiais</h2>
+
+            <p>
+                Aproveite kits promocionais exclusivos
+                para compartilhar momentos especiais.
+            </p>
+        </div>
+
+        <a href="combos.html" class="btn-primary">
+            Ver Combos
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <h3>Bolo de Rolo Premium</h3>
+
+        <p>
+            Produção artesanal • Atendimento personalizado • Recife - PE
+        </p>
+
+    </div>
+
+</footer>
+
+<a href="https://wa.me/5581993981009"
+class="whatsapp-button"
+target="_blank">
+    💬
+</a>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/app.js"></script>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<div class="cart-sidebar" id="cart-sidebar">
+
+    <div class="cart-header">
+
+        <h2>Seu Carrinho</h2>
+
+        <button onclick="closeCart()">✖</button>
+
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+
+        <h3>Total:</h3>
+
+        <span id="cart-total">R$ 0,00</span>
+
+        <button class="btn-primary checkout-btn"
+        onclick="sendOrderWhatsApp()">
+            Finalizar Pedido
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>

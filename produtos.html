@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Produtos</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+<body>
+
+<header class="header">
+
+    <nav class="navbar container">
+
+        <div class="logo">
+            Bolo de Rolo
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="produtos.html">Produtos</a></li>
+
+            <li><a href="combos.html">Combos</a></li>
+
+            <li><a href="sobre.html">Sobre</a></li>
+
+            <li><a href="contato.html">Contato</a></li>
+
+        </ul>
+
+        <div class="cart-button" onclick="openCart()">
+
+            🛒
+
+            <span id="cart-count">0</span>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<section class="container">
+
+    <div class="section-title">
+        <h2>Nossos Produtos</h2>
+    </div>
+
+    <div class="products-grid" id="featured-products"></div>
+
+</section>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/app.js"></script>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<div class="cart-sidebar" id="cart-sidebar">
+
+    <div class="cart-header">
+
+        <h2>Seu Carrinho</h2>
+
+        <button onclick="closeCart()">✖</button>
+
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+
+        <h3>Total:</h3>
+
+        <span id="cart-total">R$ 0,00</span>
+
+        <button class="btn-primary checkout-btn"
+        onclick="sendOrderWhatsApp()">
+            Finalizar Pedido
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
