@@ -1,22 +1,25 @@
-# Bolo de Rolo Premium
+# Casa do Paulinho
 
-Site profissional para vendas de bolos de rolo artesanais.
+Site desenvolvido para divulgação e vendas de bolos de rolo artesanais produzidos em Recife - PE.
+
+A proposta do projeto é transmitir uma experiência simples, acolhedora e regional, valorizando a tradição do bolo de rolo com uma identidade moderna e responsiva.
 
 ---
 
 ## Funcionalidades
 
 - Catálogo de produtos
-- Combos promocionais
-- Carrinho funcional
-- Integração WhatsApp
+- Área de combos promocionais
+- Carrinho de compras funcional
+- Finalização de pedidos via WhatsApp
 - Layout responsivo
-- Design moderno
-- Formulário de contato
+- Banner personalizado
+- Sessão "Sobre Nós"
+- Interface moderna e intuitiva
 
 ---
 
-## Tecnologias
+## Tecnologias Utilizadas
 
 - HTML5
 - CSS3
@@ -24,38 +27,62 @@ Site profissional para vendas de bolos de rolo artesanais.
 
 ---
 
-## Estrutura
+## Estrutura do Projeto
 
 - Home
 - Produtos
 - Combos
-- Sobre
+- Sobre Nós
 - Contato
+- Carrinho
 
 ---
 
-## Como Executar
+## Objetivo do Projeto
 
-1. Baixe os arquivos
-2. Abra o projeto no VS Code
-3. Execute o index.html
+O projeto foi desenvolvido com foco em:
+
+- divulgação da marca;
+- vendas online;
+- experiência do cliente;
+- fortalecimento da identidade visual;
+- aprendizado prático em desenvolvimento web;
+- portfólio profissional.
+
+---
+
+## Diferenciais
+
+- Produção artesanal
+- Identidade regional pernambucana
+- Integração direta com WhatsApp
+- Design leve e acolhedor
+- Navegação simples e prática
+
+---
+
+## Como Executar o Projeto
+
+1. Baixe os arquivos do projeto
+2. Abra a pasta no VS Code
+3. Execute o arquivo `index.html`
 
 ---
 
 ## Melhorias Futuras
 
 - Painel administrativo
-- Integração com pagamentos
-- Banco de dados
-- Área de clientes
-- Sistema de pedidos avançado
+- Integração com banco de dados
+- Sistema de login
+- Área de pedidos
+- Integração com pagamentos online
+- Cadastro dinâmico de produtos
+- Sistema completo de delivery
 
 ---
 
-## Objetivo
+## Sobre a Marca
 
-Projeto focado em:
-- vendas;
-- divulgação;
-- portfólio;
-- apresentação profissional.
+A Casa do Paulinho nasceu da vontade de compartilhar sabores feitos com carinho, do jeito simples e especial que a gente gosta aqui em Recife.
+
+Cada bolo de rolo é preparado artesanalmente, com ingredientes selecionados, cuidado nos detalhes e aquele sabor caseiro que faz diferença.
